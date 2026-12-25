@@ -25,8 +25,8 @@ Computer Engineering student at Ankara University. I work on machine learning sy
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zkoymen&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;count_private=true&amp;hide=stars%2Cissues%2Ccontribs" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=zkoymen&show_icons=true&hide_border=true&theme=default&count_private=true&hide=stars,issues,contribs" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=zkoymen&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;count_private=true&amp;hide=stars%2Cissues%2Ccontribs&amp;hide_rank=true" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=zkoymen&show_icons=true&hide_border=true&theme=default&count_private=true&hide=stars,issues,contribs&hide_rank=true" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=zkoymen&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
